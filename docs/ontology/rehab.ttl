@@ -561,6 +561,7 @@ rt:StrengthMaintenance a owl:Class ;
 
 rt:RhythmicAuditoryStimulation a owl:Class ;
     rdfs:label "节律性听觉刺激"@zh, "Rhythmic Auditory Stimulation"@en ;
+    rdfs:seeAlso <https://w3id.org/sstim/vocab#techRhythmicAuditoryCueing> ;
     rdfs:subClassOf rt:Intervention ;
     rdfs:comment "缩写 RAS。以固定节拍的听觉提示引导步态节律；对冻结步态有循证依据，是本系统的核心机制（术语表）。"@zh .
 
